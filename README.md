@@ -12,9 +12,9 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ##PROCEDURE:
-<img width="646" height="580" alt="Screenshot 2026-11-30 160553" src="https://github.com/user-attachments/assets/87a98b4c-7230-4608-9d4b-4028cae31218" />      
+<img width="400" height="400" alt="Screenshot 2026-11-30 160553" src="https://github.com/user-attachments/assets/87a98b4c-7230-4608-9d4b-4028cae31218" />      
 
-<img width="646" height="580" alt="Screenshot 2026-11-30 160612" src="https://github.com/user-attachments/assets/c409a68c-0b52-4b61-86a4-eeee50786499" />
+<img width="646" height="400" alt="Screenshot 2026-11-30 160612" src="https://github.com/user-attachments/assets/c409a68c-0b52-4b61-86a4-eeee50786499" />
 
 <img width="646" height="580" alt="Screenshot 2026-11-30 160630" src="https://github.com/user-attachments/assets/7bf40b66-ded4-4019-a542-a3f33e01c7b7" />
 
