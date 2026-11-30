@@ -22,7 +22,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 <img width="714" height="434" alt="Screenshot 2026-11-30 160748" src="https://github.com/user-attachments/assets/52cb1969-a552-4b2f-9f50-bb10ffd9cd78" />
 
-<img width="654" height="402" alt="Screenshot 2026-11-30 160807" src="https://github.com/user-attachments/assets/3acc3bfa-732d-4a68-991a-f68add29b1e1" />                                                                                                                                                                                * Select the XY plane and sketch a base plate using two circles and connecting lines.                                                                              
+<img width="654" height="402" alt="Screenshot 2026-11-30 160807" src="https://github.com/user-attachments/assets/3acc3bfa-732d-4a68-991a-f68add29b1e1" />                                                                                                                                                                                                                                                                                                                                                           
+* Select the XY plane and sketch a base plate using two circles and connecting lines.                                                                              
 * Apply the required dimensions and create two holes on the base plate                                                                                              
 * Finish the sketch and use Extrude.                                                                                                                                
 * Create a rectangular vertical support on the base plate and extrude it.                                                                                           
