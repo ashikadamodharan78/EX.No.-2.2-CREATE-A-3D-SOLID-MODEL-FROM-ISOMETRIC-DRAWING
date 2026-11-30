@@ -20,9 +20,9 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 <img width="400" height="400" alt="Screenshot 2026-11-30 160657" src="https://github.com/user-attachments/assets/6d4e30f3-0b93-4f80-ac89-9b4676919816" />
 
-<img width="646" height="580" alt="Screenshot 2026-11-30 160748" src="https://github.com/user-attachments/assets/52cb1969-a552-4b2f-9f50-bb10ffd9cd78" />
+<img width="400" height="400" alt="Screenshot 2026-11-30 160748" src="https://github.com/user-attachments/assets/52cb1969-a552-4b2f-9f50-bb10ffd9cd78" />
 
-<img width="646" height="580" alt="Screenshot 2026-11-30 160807" src="https://github.com/user-attachments/assets/3acc3bfa-732d-4a68-991a-f68add29b1e1" />                                                                                                                                                                                                                                                                                                                                                           
+<img width="400" height="400" alt="Screenshot 2026-11-30 160807" src="https://github.com/user-attachments/assets/3acc3bfa-732d-4a68-991a-f68add29b1e1" />                                                                                                                                                                                                                                                                                                                                                           
 
 
 
@@ -34,7 +34,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 * Create a triangular supporting rib between the vertical support and the base plate using the Extrude or Rib feature.
 
 ## INPUT:
-<img width="646" height="580" alt="Screenshot 2026-11-30 160529" src="https://github.com/user-attachments/assets/51fc18c1-83cb-42b5-a308-6af1cd63b543" />
+<img width="400" height="400" alt="Screenshot 2026-11-30 160529" src="https://github.com/user-attachments/assets/51fc18c1-83cb-42b5-a308-6af1cd63b543" />
 
 ##Output:
 <img width="1036" height="738" alt="Screenshot 2026-11-30 160921" src="https://github.com/user-attachments/assets/e6fe1ad6-1fbb-4225-8307-03170377c0b4" />
