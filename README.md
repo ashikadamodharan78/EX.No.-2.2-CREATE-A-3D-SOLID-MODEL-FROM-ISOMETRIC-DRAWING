@@ -14,11 +14,11 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ## PROCEDURE:
 <img width="400" height="400" alt="Screenshot 2026-11-30 160553" src="https://github.com/user-attachments/assets/87a98b4c-7230-4608-9d4b-4028cae31218" />      
 
-<img width="646" height="400" alt="Screenshot 2026-11-30 160612" src="https://github.com/user-attachments/assets/c409a68c-0b52-4b61-86a4-eeee50786499" />
+<img width="400" height="400" alt="Screenshot 2026-11-30 160612" src="https://github.com/user-attachments/assets/c409a68c-0b52-4b61-86a4-eeee50786499" />
 
-<img width="646" height="580" alt="Screenshot 2026-11-30 160630" src="https://github.com/user-attachments/assets/7bf40b66-ded4-4019-a542-a3f33e01c7b7" />
+<img width="400" height="400" alt="Screenshot 2026-11-30 160630" src="https://github.com/user-attachments/assets/7bf40b66-ded4-4019-a542-a3f33e01c7b7" />
 
-<img width="646" height="580" alt="Screenshot 2026-11-30 160657" src="https://github.com/user-attachments/assets/6d4e30f3-0b93-4f80-ac89-9b4676919816" />
+<img width="400" height="400" alt="Screenshot 2026-11-30 160657" src="https://github.com/user-attachments/assets/6d4e30f3-0b93-4f80-ac89-9b4676919816" />
 
 <img width="646" height="580" alt="Screenshot 2026-11-30 160748" src="https://github.com/user-attachments/assets/52cb1969-a552-4b2f-9f50-bb10ffd9cd78" />
 
